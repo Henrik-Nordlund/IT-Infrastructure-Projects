@@ -37,16 +37,14 @@ Hands-on identity security lab implementing Microsoft Entra Privileged Identity 
 - Planned lab – Identity & Security Operations
 
 ### Intune
-
-Practical exercises covering device management, configuration profiles, compliance policies, remediation and endpoint configuration.
-
 - <a href= "https://github.com/Henrik-Nordlund/IT-Infrastructure-Projects/blob/main/Lab%203%20%E2%80%93%20Microsoft%20Intune%3A%20Endpoint%20Management/README.md">Lab 3 – Microsoft Intune: Endpoint Management</a>
 
+Hands-on exercises covering device management, configuration profiles, compliance policies, remediation and endpoint configuration.
+
 ### Azure
+- <a href= "https://github.com/Henrik-Nordlund/IT-Infrastructure-Projects/blob/main/Lab%204%20%E2%80%93%20Azure%20Administration%20%26%20Infrastructure/README.md">Lab 4 - Azure Administration & Infrastructure</a>
 
 Hands-on infrastructure lab covering Azure resource management, RBAC, virtual networking, Windows Server deployment, security configuration, monitoring, and resource lifecycle management.
-
-- <a href= "https://github.com/Henrik-Nordlund/IT-Infrastructure-Projects/blob/main/Lab%204%20%E2%80%93%20Azure%20Administration%20%26%20Infrastructure/README.md">Lab 4 - Azure Administration & Infrastructure</a>
 
 ### Microsoft 365 Security
 
