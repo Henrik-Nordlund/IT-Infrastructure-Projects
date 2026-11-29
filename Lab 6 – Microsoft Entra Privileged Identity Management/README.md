@@ -4,7 +4,7 @@
 
 This lab explores the implementation of Microsoft Entra Privileged Identity Management (PIM) to manage and control privileged access within a Microsoft-based enterprise environment.
 
-The lab builds upon the identity infrastructure, administrative roles and security controls established in previous labs within the fictional company Nordlund Industries used throughout my labs in the Microsoft ecosystem. See the previous labs focused on RBAC and Least Privilege and Microsoft Entra Conditional Access for reference.
+The lab builds upon the identity infrastructure, administrative roles and security controls established in previous labs within the fictional company Nordlund Industries. This company serves as the enterprise environment throughout my Microsoft infrastructure and security labs. See the previous labs focused on RBAC and Least Privilege and Microsoft Entra Conditional Access for reference.
 
 The primary focus here is to reduce standing administrative privileges and implement time-limited access to privileged roles, thereby increasing control and reducing the risks associated with unnecessary administrative privileges.
 
@@ -22,15 +22,15 @@ The Security Administrator role was selected for the initial implementation of P
 
 ## Objectives
 
-The objectives is to demonstrate that the author of this report/performer of this lab:
+The objective of this lab is to demonstrate my ability to:
 
-- Understand the difference between eligible and active role assignments.
-- Can reduce standing administrative privileges.
-- knows how to implement Just-in-Time (JIT) privileged access.
-- Can configure role activation and assignment requirements.
-- Evaluate approval-based role activation.
+- Distinguish between eligible and active role assignments.
+- Reduce standing administrative privileges.
+- Implement Just-in-Time (JIT) privileged access.
+- Configure role activation and assignment requirements.
+- Implement and evaluate approval-based role activation.
 - Verify administrative access before, during and after role activation.
-- Evaluate separation of duties within the privileged access management process.
+- Apply separation of duties within the privileged access management process.
 - Monitor privileged role assignments and activation events through audit logs.
 - Preserve emergency administrative access.
 
@@ -179,7 +179,7 @@ Following the configuration changes, the updated role settings were reviewed to 
 | Approval on activation | Not required | Not required during initial test |
 | Permanent eligible assignments | Allowed | Allowed |
 | Permanent active assignments | Allowed | Not allowed |
-| Maximum direct active assignment duration | No mandatory expiration | 15 days |
+| Maximum direct active assignment duration | N6 months for time-limited assignments; permanent assignments permitted | 15 days |
 | MFA on direct active assignment | Not required | Required |
 | Justification on direct active assignment | Required | Required |
 
@@ -396,7 +396,7 @@ The PIM Resource Audit log was reviewed to verify the traceability of privileged
 
 *Figure 24 – PIM Resource Audit showing role assignment changes, configuration updates, activation requests, approval and deactivation events.*
 
-The audit records confirmed as shown above:
+As shown above, the audit records confirmed the following activities:
 
 - Removal of the permanent active Security Administrator assignment.
 - Creation of a permanent eligible role assignment.
@@ -441,7 +441,7 @@ The following table summarises the results of the practical verification and con
 | Administrative access following activation | Granted |
 | Maximum activation duration of one hour | Configured |
 | MFA requirement on activation | Configured |
-| Mandatory activation justification | Verified |
+| Mandatory activation justification | Configured; justification provided during both activation tests |
 | Restriction of permanent active assignments | Configured |
 | Maximum direct active assignment duration of 15 days | Configured |
 | Approval-based activation | Verified |
@@ -523,7 +523,7 @@ Requiring approval prevented the eligible administrator from obtaining privilege
 
 Administrative access only became available following approval and successful role activation.
 
-In a production environment, the approval process must balance security requirements with operational availability. Relying on a single designated approver may introduce an operational dependency if that individual is unavailable. Larger organizations may therefore handle this dependency better than smaller.
+In a production environment, the approval process must balance security requirements with operational availability. Relying on a single designated approver may introduce an operational dependency if that individual is unavailable. Larger organizations may therefore handle this dependency better than smaller ones. 
 
 ### Privileged Access Should Be Relinquished When No Longer Required
 
@@ -577,7 +577,7 @@ Together with the role-based access controls and Conditional Access policies est
 
 ## References
 
-Further reading if interested:
+Further reading and technical reference documentation:
 
 - [Microsoft Learn – What is Microsoft Entra Privileged Identity Management?](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure)
 - [Microsoft Learn – Configure Microsoft Entra role settings in Privileged Identity Management](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-how-to-change-default-settings)
