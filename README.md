@@ -42,7 +42,7 @@ Hands-on identity security lab implementing Microsoft Entra Privileged Identity 
 Hands-on exercises covering device management, configuration profiles, compliance policies, remediation and endpoint configuration.
 
 ### Azure
-- <a href= "https://github.com/Henrik-Nordlund/IT-Infrastructure-Projects/blob/main/Lab%204%20%E2%80%93%20Azure%20Administration%20%26%20Infrastructure/README.md">Lab 4 - Azure Administration & Infrastructure</a>
+- <a href= "https://github.com/Henrik-Nordlund/IT-Infrastructure-Projects/blob/main/Lab%204%20%E2%80%93%20Azure%20Administration%20%26%20Infrastructure/README.md">Lab 4 - Azure Administration & Infrastructure</a>  
 Hands-on infrastructure lab covering Azure resource management, RBAC, virtual networking, Windows Server deployment, security configuration, monitoring, and resource lifecycle management.
 
 ### Microsoft 365 Security
