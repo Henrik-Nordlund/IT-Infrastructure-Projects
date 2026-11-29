@@ -64,6 +64,16 @@ permanently active to eligible assignments.
 Configure selected administrative accounts with eligible
 role assignments using Microsoft Entra PIM.
 
+The existing permanent active Security Administrator role
+assignment for Erik Holm was converted to a permanent
+eligible assignment using Microsoft Entra PIM.
+
+The conversion was verified by confirming that the account
+appeared under Eligible assignments and was no longer
+listed under Active assignments.
+
+All other administrative role assignments remained unchanged.
+
 ### 3. Configure Role Activation Requirements
 
 Evaluate and configure relevant activation requirements,
