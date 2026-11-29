@@ -4,9 +4,9 @@
 
 This lab explores the implementation of Microsoft Entra Privileged Identity Management (PIM) to manage and control privileged access within a Microsoft-based enterprise environment.
 
-The lab builds upon the identity infrastructure, administrative roles and security controls established in previous labs within the fictional company Nordlund Industries. See the previous labs focused on RBAC and Least Privilege and Microsoft Entra Conditional Access for reference.
+The lab builds upon the identity infrastructure, administrative roles and security controls established in previous labs within the fictional company Nordlund Industries used throughout my labs in the Microsoft ecosystem. See the previous labs focused on RBAC and Least Privilege and Microsoft Entra Conditional Access for reference.
 
-The primary focus is to reduce standing administrative privileges and implement time-limited access to privileged roles, thereby increasing control and reducing the risks associated with unnecessary administrative privileges.
+The primary focus here is to reduce standing administrative privileges and implement time-limited access to privileged roles, thereby increasing control and reducing the risks associated with unnecessary administrative privileges.
 
 The lab also explores approval-based role activation, separation of duties and the use of audit logs to establish accountability for privileged access.
 
@@ -22,11 +22,14 @@ The Security Administrator role was selected for the initial implementation of P
 
 ## Objectives
 
+The objectives is to demonstrate that the author of this report/performer of this lab:
+
 - Understand the difference between eligible and active role assignments.
-- Reduce standing administrative privileges.
-- Implement Just-in-Time (JIT) privileged access.
-- Configure role activation and assignment requirements.
-- Evaluate approval-based role activation.
+- Can reduce standing administrative privileges.
+- knows how to implement Just-in-Time (JIT) privileged access.
+- Can configure role activation and assignment requirements.
+- <img width="1532" height="730" alt="Existing active administrative role assignments prior to the implementation of Privileged Identity Management" src="https://github.com/user-attachments/assets/be627f9e-90bc-4480-817d-0369b112a5ed" />
+Evaluate approval-based role activation.
 - Verify administrative access before, during and after role activation.
 - Evaluate separation of duties within the privileged access management process.
 - Monitor privileged role assignments and activation events through audit logs.
@@ -71,7 +74,7 @@ Unlike the administrative unit-scoped Helpdesk Administrator and User Administra
 
 Reducing standing privileges associated with this role was therefore considered a suitable starting point for the implementation of PIM.
 
-<!-- INSERT IMAGE: Existing active administrative role assignments prior to the implementation of Privileged Identity Management.png -->
+<img width="1532" height="730" alt="Existing active administrative role assignments prior to the implementation of Privileged Identity Management" src="https://github.com/user-attachments/assets/b5f61df8-0660-4793-b814-e5e6922637d1" />  
 
 *Figure 1 – Existing active administrative role assignments prior to the implementation of Privileged Identity Management.*
 
