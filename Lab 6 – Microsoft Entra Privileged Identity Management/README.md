@@ -28,8 +28,7 @@ The objectives is to demonstrate that the author of this report/performer of thi
 - Can reduce standing administrative privileges.
 - knows how to implement Just-in-Time (JIT) privileged access.
 - Can configure role activation and assignment requirements.
-- <img width="1532" height="730" alt="Existing active administrative role assignments prior to the implementation of Privileged Identity Management" src="https://github.com/user-attachments/assets/be627f9e-90bc-4480-817d-0369b112a5ed" />
-Evaluate approval-based role activation.
+- Evaluate approval-based role activation.
 - Verify administrative access before, during and after role activation.
 - Evaluate separation of duties within the privileged access management process.
 - Monitor privileged role assignments and activation events through audit logs.
