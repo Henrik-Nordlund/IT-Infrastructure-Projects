@@ -85,7 +85,7 @@ An eligible assignment allows a user to activate a privileged role when required
 
 Unlike a permanent active assignment, an eligible assignment does not continuously provide the administrative privileges associated with the role.
 
-<!-- INSERT IMAGE: Update assignments Erik Holm.png -->
+<img width="1547" height="902" alt="Update assignments Erik Holm" src="https://github.com/user-attachments/assets/42d06ebe-4318-4bc5-a441-2febc49712ed" />
 
 *Figure 2 – Modification of the existing Security Administrator role assignment for Erik Holm.*
 
@@ -93,19 +93,19 @@ The assignment type was changed from Active to Eligible.
 
 Permanent eligibility was retained to reflect Erik Holm's ongoing responsibilities as a member of the organisation's security administration function.
 
-<!-- INSERT IMAGE: Erik Holm Is eligible.png -->
+<img width="1557" height="722" alt="Erik Holm Is eligible" src="https://github.com/user-attachments/assets/3e8836fb-eed3-4d60-83ef-b89e6bc30f91" />
 
 *Figure 3 – Security Administrator role listed under Eligible assignments.*
 
 The conversion was verified by confirming that Erik Holm appeared under Eligible assignments and was no longer listed under Active assignments.
 
-<!-- INSERT IMAGE: Erik Holm is not active.png -->
+<img width="1552" height="731" alt="Erik Holm is not active" src="https://github.com/user-attachments/assets/86bfd33b-092d-4eab-ae8f-460f01571f0d" />
 
 *Figure 4 – Active administrative role assignments following the conversion of the Security Administrator role.*
 
 The membership settings were also reviewed to confirm that the assignment was permanently eligible rather than permanently active.
 
-<!-- INSERT IMAGE: Erik Holm activity details membership settings.png -->
+<img width="1555" height="847" alt="Erik Holm activity details membership settings" src="https://github.com/user-attachments/assets/e4926b92-8252-48dd-91ac-cd75ec31302f" />
 
 *Figure 5 – Membership settings confirming permanent eligibility for the Security Administrator role.*
 
@@ -117,7 +117,7 @@ The existing PIM role settings for Security Administrator were reviewed before i
 
 The initial configuration permitted an activation duration of up to eight hours and allowed permanent active role assignments.
 
-<!-- INSERT IMAGE: Securty admin initial settings.png -->
+<img width="1431" height="852" alt="Securty admin initial settings" src="https://github.com/user-attachments/assets/3671fac0-871c-4647-a4c8-7a08f4ceacdc" />
 
 *Figure 6 – Initial PIM role settings for Security Administrator prior to security hardening.*
 
@@ -131,7 +131,7 @@ The existing requirements for multifactor authentication and activation justific
 
 For the initial activation test, approval was not required.
 
-<!-- INSERT IMAGE: Edit role settings Security administrator.png -->
+<img width="1520" height="890" alt="Edit role settings Security administrator" src="https://github.com/user-attachments/assets/0a065ee2-03e8-4666-8491-8acec6b16110" />
 
 *Figure 7 – Configuration of Just-in-Time activation with a maximum duration of one hour, MFA and mandatory justification.*
 
@@ -141,11 +141,11 @@ Additional restrictions were implemented to reduce the possibility of establishi
 
 Permanent active assignments were disabled for the Security Administrator role.
 
-Direct active assignments were restricted to a maximum duration of 15 days, with requirements for MFA and justification.
+Direct active assignments were restricted to a maximum duration of 15 days, down from the default of 6 months, with requirements for MFA and justification. 
 
 Permanent eligible assignments remained permitted.
 
-<!-- INSERT IMAGE: Hardening security administrator.png -->
+<img width="1562" height="891" alt="Hardening security administrator" src="https://github.com/user-attachments/assets/cd5139ca-725d-4a68-829f-1e6c7e9e0fa0" />
 
 *Figure 8 – Hardened assignment settings restricting permanent active assignments and requiring MFA and justification for direct active assignments.*
 
@@ -163,7 +163,7 @@ Notifications were enabled for relevant recipients in connection with eligible a
 
 These notifications support administrative oversight by providing visibility into changes to privileged access.
 
-<!-- INSERT IMAGE: notification settings role settings security administrator.png -->
+<img width="1197" height="861" alt="notification settings role settings security administrator" src="https://github.com/user-attachments/assets/50c8da78-974c-4003-a29b-f24b9b06a9f4" />
 
 *Figure 9 – Notification settings for privileged role assignments and activation events.*
 
@@ -183,7 +183,7 @@ Following the configuration changes, the updated role settings were reviewed to 
 | MFA on direct active assignment | Not required | Required |
 | Justification on direct active assignment | Required | Required |
 
-<!-- INSERT IMAGE: saved documentation security hardening.png -->
+<img width="1202" height="837" alt="saved documentation security hardening" src="https://github.com/user-attachments/assets/de4dd54b-31c5-4b44-b100-67f004a94c30" />
 
 *Figure 10 – Verification of the hardened Security Administrator role settings.*
 
@@ -206,7 +206,7 @@ Access was denied with the following error:
 > Error code: 401  
 > Insufficient privileges to complete the operation.
 
-<!-- INSERT IMAGE: Erik Holm does not have access.png -->
+<img width="1552" height="800" alt="Erik Holm does not have access" src="https://github.com/user-attachments/assets/eece1f2e-e684-4700-a1b7-ddfe99b91240" />
 
 *Figure 11 – Access to Conditional Access denied before activation of the eligible Security Administrator role.*
 
@@ -222,7 +222,7 @@ The following business justification was provided:
 
 > Perform a scheduled security review of existing Conditional Access policies at Nordlund Industries.
 
-<!-- INSERT IMAGE: Activation Panel Erik Holm before activation.png -->
+<img width="1547" height="907" alt="Activation Panel Erik Holm before activation" src="https://github.com/user-attachments/assets/7814c8f1-d9a5-444e-ba4d-c51c02c2acd1" />
 
 *Figure 12 – Just-in-Time activation request for the Security Administrator role, including activation duration and business justification.*
 
@@ -232,7 +232,7 @@ As approval was not required in this initial scenario, the role could be activat
 
 The Security Administrator role subsequently appeared under Active assignments with a defined expiration time.
 
-<!-- INSERT IMAGE: Erik Hollm is activated.png -->
+<img width="1552" height="525" alt="Erik Holm is activated" src="https://github.com/user-attachments/assets/0bfcd628-954e-41bf-9248-b76016470879" />
 
 *Figure 13 – Security Administrator role successfully activated with a time-limited assignment.*
 
@@ -249,7 +249,7 @@ The following four policies were visible:
 - CA-GEO-Block-China
 - CA-LAB5-Require-Compliant-Device-Engineering
 
-<!-- INSERT IMAGE: Erik Holm can now see conditional access policies.png -->
+<img width="1542" height="907" alt="Erik Holm can now see conditional access policies" src="https://github.com/user-attachments/assets/310f45b3-939c-4fac-af20-7bf3d2a17f8d" />
 
 *Figure 14 – Successful access to existing Conditional Access policies following activation of the Security Administrator role.*
 
@@ -263,7 +263,7 @@ Following the simulated security review, Erik Holm manually deactivated the Secu
 
 A subsequent attempt to access Conditional Access was denied.
 
-<!-- INSERT IMAGE: Erik Holm has not got any access any longer.png -->
+<img width="1567" height="842" alt="Erik Holm has not got any access any longer" src="https://github.com/user-attachments/assets/744eac9a-0e11-4895-a44e-dd15e17f1b08" />
 
 *Figure 15 – Administrative access denied following manual deactivation of the Security Administrator role.*
 
@@ -287,7 +287,7 @@ The previously configured activation requirements remained in place:
 - Multifactor authentication.
 - Mandatory business justification.
 
-<!-- INSERT IMAGE: separation of duties.png -->
+<img width="1566" height="906" alt="separation of duties" src="https://github.com/user-attachments/assets/e9398652-f803-4576-9872-16aaae6667c7" />
 
 *Figure 16 – Configuration of mandatory approval for Security Administrator role activation, with a designated approver.*
 
@@ -305,7 +305,7 @@ Unlike the initial activation scenario, the role was not immediately activated.
 
 The request remained pending until reviewed by the designated approver.
 
-<!-- INSERT IMAGE: Privileged role activation pending approval.png -->
+<img width="1552" height="546" alt="Privileged role activation pending approval" src="https://github.com/user-attachments/assets/457862e9-6fcf-45cf-955a-3f4250ef42d7" />
 
 *Figure 17 – Security Administrator activation request pending approval.*
 
@@ -315,7 +315,7 @@ Before the activation request was approved, Erik Holm attempted to access Condit
 
 Access was denied because the Security Administrator role had not yet been activated.
 
-<!-- INSERT IMAGE: Access denied while awaiting approval.png -->
+<img width="1567" height="781" alt="Access denied while awaiting approval" src="https://github.com/user-attachments/assets/3ae753b8-ba9a-4177-bf99-28764995ecb5" />
 
 *Figure 18 – Access to Conditional Access denied while the privileged role activation request was awaiting approval.*
 
@@ -336,7 +336,7 @@ The request was approved with the following justification:
 
 > Approved for a scheduled follow-up security review of existing Conditional Access policies at Nordlund Industries.
 
-<!-- INSERT IMAGE: Privileged role activation approved.png -->
+<img width="1552" height="891" alt="Privileged role activation approved" src="https://github.com/user-attachments/assets/231342a6-42ae-4933-9c08-3c1d0994a462" />
 
 *Figure 19 – Review and approval of the Security Administrator activation request by the designated approver.*
 
@@ -348,7 +348,7 @@ Following approval, Erik Holm reviewed the active role assignments in Microsoft 
 
 The Security Administrator role was now listed as Activated, with a defined expiration time.
 
-<!-- INSERT IMAGE: Privileged role activated following approval.png -->
+<img width="1550" height="442" alt="Privileged role activated following approval" src="https://github.com/user-attachments/assets/05ab9e0e-6801-4e5d-988c-0998c1fc2cc6" />
 
 *Figure 20 – Successful activation of the Security Administrator role following approval.*
 
@@ -362,7 +362,7 @@ Initially, access was still denied despite the role being listed as active.
 
 Following a browser page refresh, the Conditional Access policies became accessible without requiring another sign-in.
 
-<!-- INSERT IMAGE: Access granted following approval.png -->
+<img width="1547" height="906" alt="Access granted following approval" src="https://github.com/user-attachments/assets/c452eacb-ad34-4a48-87f1-95a65fe0b1a9" />
 
 *Figure 21 – Successful access to Conditional Access policies following approval and activation of the Security Administrator role.*
 
@@ -376,13 +376,13 @@ Following completion of the simulated security review, Erik Holm manually deacti
 
 The Active assignments view was reviewed to verify that the role was no longer active.
 
-<!-- INSERT IMAGE: Privileged role deactivated.png -->
+<img width="1556" height="546" alt="Privileged role deactivated" src="https://github.com/user-attachments/assets/459d8eb1-e4f3-4d26-a64a-b2a4eea5412a" />
 
 *Figure 22 – No active role assignments remaining following deactivation of the Security Administrator role.*
 
 A subsequent attempt to access Conditional Access was denied.
 
-<!-- INSERT IMAGE: Privileged role deactivated no access.png -->
+<img width="1537" height="762" alt="Privileged role deactivated no access" src="https://github.com/user-attachments/assets/5fe9c200-b1bc-4a8d-afd1-85eaad7676b2" />
 
 *Figure 23 – Access to Conditional Access denied following deactivation of the approved privileged role.*
 
@@ -392,11 +392,11 @@ The approval-based activation scenario therefore demonstrated the complete proce
 
 The PIM Resource Audit log was reviewed to verify the traceability of privileged access management activities throughout both activation scenarios.
 
-<!-- INSERT IMAGE: Resource audit.png -->
+<img width="1552" height="887" alt="Resource audit" src="https://github.com/user-attachments/assets/50cd5de4-c2cb-4711-b8fb-120304d77281" />
 
 *Figure 24 – PIM Resource Audit showing role assignment changes, configuration updates, activation requests, approval and deactivation events.*
 
-The audit records confirmed:
+The audit records confirmed as shown above:
 
 - Removal of the permanent active Security Administrator assignment.
 - Creation of a permanent eligible role assignment.
@@ -523,7 +523,7 @@ Requiring approval prevented the eligible administrator from obtaining privilege
 
 Administrative access only became available following approval and successful role activation.
 
-In a production environment, the approval process must balance security requirements with operational availability. Relying on a single designated approver may introduce an operational dependency if that individual is unavailable.
+In a production environment, the approval process must balance security requirements with operational availability. Relying on a single designated approver may introduce an operational dependency if that individual is unavailable. Larger organizations may therefore handle this dependency better than smaller.
 
 ### Privileged Access Should Be Relinquished When No Longer Required
 
@@ -576,6 +576,8 @@ Together with the role-based access controls and Conditional Access policies est
 - Lab 5 – Microsoft Entra Conditional Access
 
 ## References
+
+Further reading if interested:
 
 - [Microsoft Learn – What is Microsoft Entra Privileged Identity Management?](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure)
 - [Microsoft Learn – Configure Microsoft Entra role settings in Privileged Identity Management](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-how-to-change-default-settings)
