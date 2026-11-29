@@ -38,7 +38,6 @@ Hands-on identity security lab implementing Microsoft Entra Privileged Identity 
 
 ### Intune
 - <a href= "https://github.com/Henrik-Nordlund/IT-Infrastructure-Projects/blob/main/Lab%203%20%E2%80%93%20Microsoft%20Intune%3A%20Endpoint%20Management/README.md">Lab 3 – Microsoft Intune: Endpoint Management</a>
-
 Hands-on exercises covering device management, configuration profiles, compliance policies, remediation and endpoint configuration.
 
 ### Azure
