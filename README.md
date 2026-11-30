@@ -20,7 +20,7 @@ Practical lab work and documentation focused on IT support, Microsoft 365, Azure
 
 ### Entra ID
 
-Practical exercises covering users, groups, administrative units, identity management, role-based access control, Conditional Access and identity security.
+Hands-on labs covering corporate identity management, users, groups, administrative units, role-based access control (RBAC), delegated administration, Conditional Access, Privileged Identity Management (PIM), and identity security.
 
 - <a href= "https://github.com/Henrik-Nordlund/IT-Infrastructure-Projects/blob/main/Lab%201%20%E2%80%93%20Microsoft%20Entra%20ID%20Corporate%20Identity%20Structure/README.md">Lab 1 – Microsoft Entra ID: Corporate Identity Structure</a>  
 Hands-on identity administration lab covering the implementation of a corporate identity structure in Microsoft Entra ID, including user accounts, administrative units, security groups, Microsoft 365 groups, and organizational identity management.
