@@ -15,6 +15,8 @@ Practical lab work and documentation focused on IT support, Microsoft 365, Azure
 - Identity and access management
 - Identity security
 - Networking
+- Privileged access management (PAM)
+- Role-based access control (RBAC)
 
 ## Labs
 
