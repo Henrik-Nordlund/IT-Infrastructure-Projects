@@ -6,17 +6,19 @@ Practical lab work and documentation focused on IT support, Microsoft 365, Azure
 
 - Microsoft Entra ID
 - Microsoft 365
-- Azure
-- Intune
-- Purview
+- Microsoft Intune
+- Microsoft Azure
+- Microsoft Purview
 - Active Directory
 - Windows Server
 - IT support and troubleshooting
-- Identity and access management
-- Identity security
+- Endpoint management
 - Networking
-- Privileged access management (PAM)
+- Identity and access management (IAM)
+- Identity security
 - Role-based access control (RBAC)
+- Conditional Access
+- Privileged access management (PAM)
 
 ## Labs
 
