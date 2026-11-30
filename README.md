@@ -22,9 +22,11 @@ Practical lab work and documentation focused on IT support, Microsoft 365, Azure
 
 Practical exercises covering users, groups, administrative units, identity management, role-based access control, Conditional Access and identity security.
 
-- <a href= "https://github.com/Henrik-Nordlund/IT-Infrastructure-Projects/blob/main/Lab%201%20%E2%80%93%20Microsoft%20Entra%20ID%20Corporate%20Identity%20Structure/README.md">Lab 1 – Microsoft Entra ID: Corporate Identity Structure</a>
+- <a href= "https://github.com/Henrik-Nordlund/IT-Infrastructure-Projects/blob/main/Lab%201%20%E2%80%93%20Microsoft%20Entra%20ID%20Corporate%20Identity%20Structure/README.md">Lab 1 – Microsoft Entra ID: Corporate Identity Structure</a>  
+Hands-on identity administration lab covering the implementation of a corporate identity structure in Microsoft Entra ID, including user accounts, administrative units, security groups, Microsoft 365 groups, and organizational identity management.
 
-- <a href= "https://github.com/Henrik-Nordlund/IT-Infrastructure-Projects/blob/main/Lab%202%20%E2%80%93%20Microsoft%20Entra%20ID%20RBAC%20and%20Least%20Privilege/README.md">Lab 2 – Microsoft Entra ID: RBAC and Least Privilege</a>
+- <a href= "https://github.com/Henrik-Nordlund/IT-Infrastructure-Projects/blob/main/Lab%202%20%E2%80%93%20Microsoft%20Entra%20ID%20RBAC%20and%20Least%20Privilege/README.md">Lab 2 – Microsoft Entra ID: RBAC and Least Privilege</a>  
+Hands-on identity and access management lab covering role-based access control (RBAC), delegated administration, administrative unit-scoped and tenant-wide role assignments, and verification of administrative permissions in accordance with the principle of least privilege.
 
 - <a href= "https://github.com/Henrik-Nordlund/IT-Infrastructure-Projects/blob/main/Lab%205%20%E2%80%93%20Microsoft%20Entra%20Conditional%20Access/README.md">Lab 5 – Microsoft Entra Conditional Access</a>    
 Hands-on identity security lab covering Conditional Access policies, MFA enforcement, device compliance, location-based access controls, and policy evaluation using Report-only mode, What If, and sign-in logs.
