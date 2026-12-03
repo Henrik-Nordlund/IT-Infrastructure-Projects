@@ -2,6 +2,10 @@
 
 Practical lab work and documentation focused on IT support, Microsoft 365, Azure, infrastructure, and the Microsoft ecosystem.
 
+[→ Go directly to projects](#labs)
+
+## Areas
+
 ## Areas
 
 - Microsoft Entra ID
