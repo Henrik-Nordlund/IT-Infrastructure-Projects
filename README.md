@@ -6,8 +6,6 @@ Practical lab work and documentation focused on IT support, Microsoft 365, Azure
 
 ## Areas
 
-## Areas
-
 - Microsoft Entra ID
 - Microsoft 365
 - Microsoft Intune
