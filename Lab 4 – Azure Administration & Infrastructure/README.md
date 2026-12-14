@@ -322,5 +322,3 @@ After completing the lab and documenting the results, I deleted the dedicated Re
 I verified that the Resource Group was no longer present in the Azure subscription. Other, unrelated Resource Groups were left untouched.
 
 This completed the Azure resource lifecycle, from deployment and configuration through testing, verification, and cleanup.
-
-**Status:** Completed.
