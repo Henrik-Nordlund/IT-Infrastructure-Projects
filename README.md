@@ -40,7 +40,7 @@ Hands-on identity security lab covering Conditional Access policies, MFA enforce
 - <a href= "https://github.com/Henrik-Nordlund/IT-Infrastructure-Projects/blob/main/Lab%206%20%E2%80%93%20Microsoft%20Entra%20Privileged%20Identity%20Management/README.md">Lab 6 – Microsoft Entra Privileged Identity Management</a>    
 Hands-on identity security lab implementing Microsoft Entra Privileged Identity Management (PIM) to reduce standing administrative privileges. It covers eligible role assignments, Just-in-Time (JIT) access, MFA and justification requirements, approval workflows, separation of duties, and verification of privileged access activation and revocation through testing and audit logs.
 
-- **[Lab 7 – Entra ID Protection: Risk Analysis & Reporting](Lab%207%20-%20Entra%20ID%20Protection%20-%20Risk%20Analysis%20%26%20Reporting/README.md)** <badge color="warning">In progress</badge>  
+- **[Lab 7 – Entra ID Protection: Risk Analysis & Reporting](Lab%207%20-%20Entra%20ID%20Protection%20-%20Risk%20Analysis%20%26%20Reporting/README.md)** - IN PROGRESS ** 
 Hands-on identity security lab exploring Microsoft Entra ID Protection, including user and sign-in risk, risk detections, risk-based Conditional Access, investigation, remediation, and risk reporting.
 
 - Planned lab – Identity Governance
