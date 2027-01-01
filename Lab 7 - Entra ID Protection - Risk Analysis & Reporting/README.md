@@ -170,6 +170,33 @@ Insider risk evaluates users based on risky data-related activities and supports
 
 These risk levels are assigned through Adaptive Protection and can be used as conditions in Conditional Access policies.
 
+#### Grant Controls
+
+The Grant controls section was examined to identify the available access enforcement options in Conditional Access.
+
+The interface provides two primary access decisions:
+
+- Block access
+- Grant access
+
+Grant access can be configured with requirements such as:
+
+- Multifactor authentication
+- Authentication strength
+- Compliant device
+- Microsoft Entra hybrid joined device
+- Approved client app
+- App protection policy
+- Password change
+- Risk remediation
+- Identity verification
+
+When multiple grant controls are selected, the policy can require either all selected controls or at least one of them.
+
+The **Require risk remediation** control is particularly relevant to Identity Protection, as it allows access enforcement to be linked to risk remediation requirements.
+
+No policy configuration was saved or activated during this investigation.
+
 ## References
 
 - [Microsoft Entra ID Protection Documentation](https://learn.microsoft.com/en-us/entra/id-protection/)
