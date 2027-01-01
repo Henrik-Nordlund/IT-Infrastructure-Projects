@@ -94,6 +94,30 @@ This provides a baseline for understanding how
 Microsoft Entra ID Protection presents user risk
 information in the environment.
 
+#### Risk Detections – Investigation
+
+The Risk Detections report was inspected. No risk
+detection records were available in the tenant at
+the time of investigation.
+
+Microsoft Entra ID Protection provides 23 detection
+types covering identity-related threats and anomalous
+activities, including:
+
+- Anonymous and malicious IP addresses
+- Atypical and impossible travel
+- Password spray
+- Device code phishing
+- Anomalous tokens
+- Suspicious MFA activity
+- Suspicious inbox manipulation
+- Unfamiliar sign-in properties
+- Microsoft Entra threat intelligence
+
+The report supports CSV exports of up to 250,000
+records. Larger datasets can be retrieved through
+reporting APIs.
+
 ## References
 
 - [Microsoft Entra ID Protection Documentation](https://learn.microsoft.com/en-us/entra/id-protection/)
