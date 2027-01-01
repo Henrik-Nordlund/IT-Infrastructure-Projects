@@ -197,6 +197,27 @@ The **Require risk remediation** control is particularly relevant to Identity Pr
 
 No policy configuration was saved or activated during this investigation.
 
+#### Session Controls
+
+The Session controls section was examined to identify the available options for controlling user sessions after access has been granted.
+
+The available controls include:
+
+- App enforced restrictions
+- Conditional Access App Control
+- Sign-in frequency
+- Persistent browser session
+- Continuous Access Evaluation (CAE) customization
+- Resilience defaults
+- Token protection for sign-in sessions
+- Global Secure Access security profiles
+
+App enforced restrictions are supported by Office 365, Exchange Online and SharePoint Online. Global Secure Access security profiles apply only to Global Secure Access resources.
+
+Session controls complement Grant controls by allowing organizations to manage session behavior and limit access within supported cloud applications.
+
+No session controls were configured or activated during this investigation.
+
 ## References
 
 - [Microsoft Entra ID Protection Documentation](https://learn.microsoft.com/en-us/entra/id-protection/)
