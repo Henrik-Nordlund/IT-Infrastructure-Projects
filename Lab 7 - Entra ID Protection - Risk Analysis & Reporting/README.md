@@ -118,6 +118,46 @@ The report supports CSV exports of up to 250,000
 records. Larger datasets can be retrieved through
 reporting APIs.
 
+### Risk-Based Conditional Access – Policy Configuration
+
+The Conditional Access policy creation interface was inspected to examine how identity risk signals can be incorporated into access control decisions.
+
+The following risk conditions were available:
+
+- **User risk:** Evaluates the likelihood that a user account has been compromised.
+- **Sign-in risk:** Evaluates the likelihood that a sign-in session has been compromised.
+- **Agent risk:** Evaluates the likelihood that an agent is exhibiting anomalous behavior.
+- **Insider risk:** Assesses user risk based on data-related activities through Microsoft Purview Insider Risk Management.
+
+User risk and Sign-in risk were identified as configurable conditions within standard Conditional Access policies.
+
+The tenant contained four existing user-created Conditional Access policies. No dedicated risk-based policies were configured at the time of inspection.
+
+No new policies were created or existing policies modified during this investigation.
+
+#### Risk Condition Configuration
+
+The Conditional Access policy interface was examined to identify the available configuration options for User risk and Sign-in risk.
+
+Both conditions provide a Yes/No configuration toggle and allow policies to target specific risk levels.
+
+**User risk levels:**
+- High
+- Medium
+- Low
+
+**Sign-in risk levels:**
+- High
+- Medium
+- Low
+- No risk
+
+Sign-in risk is generated based on real-time risk detections.
+
+This demonstrates how identity risk signals can be incorporated into Conditional Access policies to enforce different access requirements depending on the assessed risk level.
+
+No policy configuration was saved or activated during this investigation.
+
 ## References
 
 - [Microsoft Entra ID Protection Documentation](https://learn.microsoft.com/en-us/entra/id-protection/)
