@@ -218,6 +218,16 @@ Session controls complement Grant controls by allowing organizations to manage s
 
 No session controls were configured or activated during this investigation.
 
+**Risk Assessment and Policy Enforcement**
+
+Risk levels are assessed by Microsoft Entra ID Protection, not manually defined by the administrator.
+
+The administrator determines which risk levels should trigger a Conditional Access policy and what access requirements or restrictions should apply.
+
+Microsoft Entra ID Protection analyzes risk signals and detections, assigns a risk level (Low, Medium or High), and makes this assessment available to Conditional Access.
+
+This separation allows organizations to use Microsoft's risk assessment capabilities while retaining control over how each risk level affects access decisions.
+
 ## References
 
 - [Microsoft Entra ID Protection Documentation](https://learn.microsoft.com/en-us/entra/id-protection/)
