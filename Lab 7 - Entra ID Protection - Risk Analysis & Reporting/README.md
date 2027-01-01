@@ -81,6 +81,19 @@ The lab highlights the importance of continuous risk monitoring, risk-based acce
 
 No real personal information, credentials or sensitive organizational data will be published in this repository.
 
+
+#### Risky Users – Initial Assessment
+
+The initial assessment of the tenant showed 21 users
+classified as No risk (100%).
+
+No users were classified as Low, Medium or High risk
+at the time of inspection.
+
+This provides a baseline for understanding how
+Microsoft Entra ID Protection presents user risk
+information in the environment.
+
 ## References
 
 - [Microsoft Entra ID Protection Documentation](https://learn.microsoft.com/en-us/entra/id-protection/)
