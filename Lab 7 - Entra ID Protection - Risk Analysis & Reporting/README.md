@@ -158,6 +158,18 @@ This demonstrates how identity risk signals can be incorporated into Conditional
 
 No policy configuration was saved or activated during this investigation.
 
+**Insider risk**
+
+The Conditional Access interface also provides an Insider risk condition integrated with Microsoft Purview Insider Risk Management and Adaptive Protection.
+
+Insider risk evaluates users based on risky data-related activities and supports three risk levels:
+
+- Elevated
+- Moderate
+- Minor
+
+These risk levels are assigned through Adaptive Protection and can be used as conditions in Conditional Access policies.
+
 ## References
 
 - [Microsoft Entra ID Protection Documentation](https://learn.microsoft.com/en-us/entra/id-protection/)
